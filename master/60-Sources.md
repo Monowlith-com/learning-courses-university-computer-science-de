@@ -2,9 +2,9 @@
 document_id: university_computer_science_de:quellenverzeichnis
 series_id: university_computer_science_de:_index
 series_part: 91
-document_version: 0.1.6
+document_version: 0.1.7
 created: '2026-11-12'
-updated: '2026-11-27'
+updated: '2026-11-29'
 title: Quellenverzeichnis
 author: Stephan Kühn
 document_type: Begleitmaterial
@@ -34,7 +34,7 @@ Die Lektionen und die Navigation funktionieren ohne Internet. Die hier genannten
 **Altbestand:** **385 unterschiedliche URLs** in **50 Lektionen** mit externen Webverweisen.
 
 1.  [M1-L1 – Was ist Informatik?](30-M01-L01.md)
-    - [ACM/IEEE-CS/AAAI, CS2023 – Knowledge Areas](https://csed.acm.org/knowledge-areas/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · curriculare Einordnung · Zuletzt abgerufen: 2026-11-22
+    - [ACM/IEEE-CS/AAAI, CS2023 – Knowledge Areas](https://csed.acm.org/knowledge-areas/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · curriculare Einordnung · Zuletzt abgerufen: 2026-11-22 · [Einführung](10-Introduction.md)
     - [**ACM/IEEE-CS/AAAI, CS2023 – Überblick:**](https://csed.acm.org/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Thematischer Bezug zur Lektion: S5: Die vier klassischen Blickrichtungen der Informatik · Zuletzt abgerufen: 2026-11-22
 2.  [M1-L2 – Wie Computer wirklich funktionieren](30-M01-L02.md)
     - [Arm Developer – Einführung in die Arm-Architektur](https://developer.arm.com/-/media/Arm%20Developer%20Community/PDF/Learn%20the%20Architecture/Introducing%20the%20Arm%20architecture.pdf?revision=0b6b67ea-edd7-4975-b23c-d4904ac0cb35){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Instruktionssatz, Register, Software-/Hardwarevertrag · Zuletzt abgerufen: 2026-11-22
@@ -306,7 +306,7 @@ Die Lektionen und die Navigation funktionieren ohne Internet. Die hier genannten
     - [Hugging Face TRL, „SFT Trainer“](https://huggingface.co/docs/trl/en/sft_trainer){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Formate für Anweisungs-/Antwortdaten, Lernen an Assistentenausgaben, PEFT-Unterstützung · Zuletzt abgerufen: 2026-11-22
     - [Hugging Face TRL, „DPO Trainer“](https://huggingface.co/docs/trl/dpo_trainer){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · DPO anhand bevorzugter und abgelehnter Antwortpaare; Referenzmodell und Training · Zuletzt abgerufen: 2026-11-22
     - [Mitchell u. a. (2019), „Model Cards for Model Reporting“](https://research.google/pubs/model-cards-for-model-reporting/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · transparente Dokumentation von Einsatzzweck, Qualität und Grenzen · Zuletzt abgerufen: 2026-11-22
-    - [US National Institute of Standards and Technology (NIST, 2024), „Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile“](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Risikomanagement und systematische Evaluation generativer KI · Zuletzt abgerufen: 2026-11-22
+    - [US National Institute of Standards and Technology (NIST, 2024), „Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile“](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Risikomanagement und systematische Evaluation generativer KI · Zuletzt abgerufen: 2026-11-22 · [Einführung](10-Introduction.md)
     - [OpenAI, „Aligning language models to follow instructions“ (2022)](https://openai.com/index/instruction-following/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · historische Einordnung von Instruction-Following und Grenzen von InstructGPT · Zuletzt abgerufen: 2026-11-22
 30. [M6-L4 – KI mit Wissen, Werkzeugen und Agenten](30-M06-L04.md)
     - [Microsoft Learn, „Retrieval augmented generation (RAG) and indexes in Microsoft Foundry“](https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Retrieve/Augment/Generate, Indexarten, Grounding und Quellen · Zuletzt abgerufen: 2026-11-22
@@ -455,7 +455,7 @@ Die Lektionen und die Navigation funktionieren ohne Internet. Die hier genannten
     - [Cornell University, CS 2110 – Loop Invariants (2022)](https://www.cs.cornell.edu/courses/cs2110/2022fa/lectures/loopinv/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Ausführlicher Beweisrahmen für binäre Suche mit Invariante und Terminierungsargument · Zuletzt abgerufen: 2026-11-22
     - [**Clay Mathematics Institute – P versus NP:** Der Problemstatus wird weiterhin als *Unsolved* geführt; die Problemstellung ist offen.](https://www.claymath.org/millennium/p-vs-np/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Thematischer Bezug zur Lektion: S12: P, NP, NP-vollständig und NP-schwer · Zuletzt abgerufen: 2026-11-22
     - [MIT OpenCourseWare, 6.006 – Introduction to Algorithms, Syllabus](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/pages/syllabus/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Trennung von Algorithmusbeschreibung, Korrektheitsargument und Zeit-/Speicheranalyse · Zuletzt abgerufen: 2026-11-22
-    - [Stanford Encyclopedia of Philosophy – The Church-Turing Thesis](https://plato.stanford.edu/entries/church-turing/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Effektive Berechnung und Church-Turing-These · Zuletzt abgerufen: 2026-11-22
+    - [Stanford Encyclopedia of Philosophy – The Church-Turing Thesis](https://plato.stanford.edu/entries/church-turing/){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Effektive Berechnung und Church-Turing-These · Zuletzt abgerufen: 2026-11-22 · [Einführung](10-Introduction.md)
     - [Stanford Encyclopedia of Philosophy – Entscheidungsproblem](https://plato.stanford.edu/entries/church-turing/decision-problem.html){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Grenzen algorithmischer Entscheidbarkeit (Abruf der Übersichts-/Metadatenseite) · Zuletzt abgerufen: 2026-11-22
     - [Leslie Lamport – Safety, Liveness, and Fairness (2019)](https://lamport.azurewebsites.net/tla/safety-liveness.pdf){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Mathematische Unterscheidung von Safety- und Liveness-Eigenschaften · Zuletzt abgerufen: 2026-11-22
     - [Leslie Lamport – PlusCal Tutorial](https://lamport.azurewebsites.net/tla/tutorial/intro.html){referrerpolicy="no-referrer" rel="noopener noreferrer" target="_blank"} · Übersetzung von PlusCal zu TLA+ · Zuletzt abgerufen: 2026-11-22
@@ -579,6 +579,7 @@ Die folgenden Belege ergänzen das historische Verzeichnis. Bereits dort aufgef�
 - [Introduction to Probability – Conditioning and Independence](https://www.probabilitycourse.com/chapter5/5_1_3_conditioning_independence.php) · M16-L3: conditional distributions; independence; total probability and expectation (Prüfumfang: Text) · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M16-L3](30-M16-L03.md#S7)
 - [Scratchapixel – Rasterization: a Practical Implementation](https://www.scratchapixel.com/lessons/3d-basic-rendering/rasterization-practical-implementation/rasterization-practical-implementation.html) · M19-L1: Implementation notes; perspective-correct interpolation; depth test (Prüfumfang: Text) · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M19-L1](30-M19-L01.md#S7)
 - [SPEC CPU 2017 – Run and Reporting Rules](https://www.spec.org/cpu2017/docs/runrules.html) · M20-L1: §1.2.1–1.3.1 (Prüfumfang: Text) · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M20-L1](30-M20-L01.md#S7)
+- [Computer History Museum – Timeline of Computer History: Computers](https://www.computerhistory.org/timeline/computers/) · Einträge 1941, 1945, 1948 und 1949: Entwicklung programmierbarer und speicherprogrammierter Rechner · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
 
 ## Weitere vorhandene Verweise {#S2}
 
