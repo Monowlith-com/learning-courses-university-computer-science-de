@@ -1,4 +1,4 @@
-# Universität · Informatik
+# Universität – Informatik
 
 Thematisch gegliederter Lernkurs in deutscher Sprache.
 
@@ -32,7 +32,7 @@ Dieser Kurs umfasst 78 Lektionen in 20 Modulen. Die Materialien können der Reih
 | Feld | Bedeutung |
 |---|---|
 | `document_id` | Kursübergreifend eindeutige Dokumentkennung |
-| `series_id` | Document-ID des ersten Kursdokuments |
+| `series_id` | Document-ID des Serienankers (bei nummerierter Struktur: Kursübersicht) |
 | `series_part` | Fortlaufende Position ab 1 |
 | `document_version` | Dokumentversion |
 | `language`, `study_level` | Sprache und Bildungsniveau |
@@ -47,7 +47,7 @@ Dieser Kurs umfasst 78 Lektionen in 20 Modulen. Die Materialien können der Reih
 - `data/` – JavaScript-Datendateien für den Reader
 - `media/img/` – sämtliche Bilder des jeweiligen Kurses
 - `docs/` – öffentliche Dokumentation
-- `master/` – Markdown-Lektionen und Anhänge; `master/pages/` für kursbezogene Hilfsseiten
+- `master/` – nummerierte Markdown-Dokumente in Lesereihenfolge: Einführung, Übersicht, Lektionen, Studienweg und Quellen
 
 </details>
 
