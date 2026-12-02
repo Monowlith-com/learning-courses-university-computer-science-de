@@ -1,8 +1,9 @@
+<p align="right"><a href="../README.md">EN</a> · <a href="../README_de.md">DE</a></p>
+
 # Universität – Informatik
 
 Thematisch gegliederter Lernkurs in deutscher Sprache.
 
-![status](https://img.shields.io/badge/status-active-brightgreen?style=flat-square)
 ![type](https://img.shields.io/badge/type-learning%20course-blue?style=flat-square)
 ![category](https://img.shields.io/badge/category-education-blue?style=flat-square)
 ![language](https://img.shields.io/badge/language-DE-blue?style=flat-square)
@@ -50,6 +51,22 @@ Dieser Kurs umfasst 78 Lektionen in 20 Modulen. Die Materialien können der Reih
 - `master/` – nummerierte Markdown-Dokumente in Lesereihenfolge: Einführung, Übersicht, Lektionen, Studienweg und Quellen
 
 </details>
+
+## Offline nutzen
+
+1. Das [Reader-Repository learning-courses](https://github.com/Monowlith-com/learning-courses) und die gewünschten Kurs-Repositories herunterladen: **Code → Download ZIP**.
+2. ZIPs entpacken und alle Repo-Ordner **nebeneinander** in einen gemeinsamen Ordner legen. Den ZIP-Zusatz `-main` entfernen; die Repository-Namen müssen exakt stimmen.
+3. `learning-courses/index.html` im Browser öffnen. Kein Server und keine Installation erforderlich.
+
+```text
+Learning/
+├── learning-courses/
+├── learning-courses-university-art-history-de/
+├── learning-courses-university-art-history-en/
+└── learning-courses-school-geography-de/
+```
+
+Der Reader prüft die lokalen Kurs-Metadaten für Deutsch und Englisch getrennt. Lokal vorhandene Kurse öffnen direkt. Ist nur eine Sprachfassung lokal vorhanden, wird sie bevorzugt geöffnet und am Status genannt. Fehlt der Kurs vollständig, führt die gekennzeichnete Karte zum Online-Kurs. Nach dem Kopieren neuer Kurse die Übersicht neu laden. Für Unterricht: Den gesamten vorbereiteten Learning-Ordner auf die Schülergeräte kopieren und die gewünschten Kurse einmal ohne Internet testen. Notizen und Lesestand bleiben im jeweiligen Browser. Externe Quellen benötigen gegebenenfalls Internet.
 
 ## Lizenz
 
