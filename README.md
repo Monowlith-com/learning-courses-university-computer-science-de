@@ -1,4 +1,4 @@
-<p align="right"><a href="README.md">EN</a> · <a href="README_de.md">DE</a></p>
+<p align="right"><a href="README.md"><img src="https://img.shields.io/badge/EN-35434b?style=flat-square" alt="EN" height="24"></a> <a href="README_de.md"><img src="https://img.shields.io/badge/DE-64717a?style=flat-square" alt="DE" height="24"></a></p>
 
 # University · Computer Science
 
