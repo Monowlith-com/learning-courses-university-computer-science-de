@@ -200,3 +200,7 @@ Die folgenden Lektionen ergänzen die bestehenden Lernwege. Beachte die Niveaus 
 - [M20-L1 – Reproduzierbares Informatikprojekt und Forschungsbericht](30-M20-L01.md) — Bachelor/Master; Projekt
 - [M20-L2 – Interdisziplinäres Informatikprojekt: Modelle, Daten und Verantwortung](30-M20-L02.md) — Master; Wahlpflichtvertiefung
 
+## Quellen {#S14}
+
+- [KIT – Informatik-Bachelor 2026, Basispraktikum Agentic Software Engineering](https://www.informatik.kit.edu/downloads/stud/82-079-H-2026_v1_2026-10-12_de.html) · Bezug: Belegbasis · Zuletzt abgerufen: 2026-11-22
+- [Universität Bonn – Modulhandbuch Master Computer Science (WiSe 2025)](https://www.informatik.uni-bonn.de/de/studium/pruefungsamt/dokumente/modulhandbuch-master-computer-science-wise2025.pdf) · Bezug: Belegbasis · Zuletzt abgerufen: 2026-11-22
